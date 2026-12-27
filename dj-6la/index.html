@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DJ 6LA · House, Tech House + Club · Los Angeles</title>
-<meta name="description" content="DJ 6LA is an LA based DJ playing house, tech house and club. Got cancer. Started DJing. First mix drops December 30, 2026 on SoundCloud.">
+<meta name="description" content="DJ 6LA is an LA based DJ playing house, tech house and club. Got cancer. Started DJing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -225,6 +225,97 @@
     border: 1px solid var(--band-cyan);
   }
 
+  /* SoundCloud listen area */
+  .listen-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    gap: 2rem;
+    align-items: start;
+  }
+  .set-kicker {
+    font-family: 'Anton', sans-serif;
+    font-size: 1.35rem;
+    letter-spacing: 0.02em;
+    line-height: 1.1;
+    margin: 0 0 0.7rem;
+    color: var(--ink);
+  }
+  .soundcloud-embed-slot {
+    background: var(--band-bg);
+    color: var(--band-text);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    min-height: 300px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-end;
+    gap: 0.35rem;
+    position: relative;
+    overflow: hidden;
+    margin-top: 1.4rem;
+  }
+  .soundcloud-embed-slot::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 18% 0%, rgba(224,51,140,0.42), transparent 52%),
+                radial-gradient(circle at 92% 110%, rgba(31,184,201,0.34), transparent 52%);
+    pointer-events: none;
+  }
+  .soundcloud-embed-slot > * { position: relative; z-index: 1; }
+  .soundcloud-embed-slot iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+    display: block;
+  }
+  .slot-play {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: var(--pink);
+    position: relative;
+    margin-bottom: auto;
+    flex: 0 0 auto;
+  }
+  .slot-play::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 55%;
+    transform: translate(-50%, -50%);
+    border-left: 18px solid #fff;
+    border-top: 11px solid transparent;
+    border-bottom: 11px solid transparent;
+  }
+  .slot-title {
+    font-family: 'Anton', sans-serif;
+    font-size: 1.7rem;
+    letter-spacing: 0.02em;
+    line-height: 1;
+  }
+  .slot-service {
+    color: var(--band-text-muted);
+    font-size: 0.9rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .set-tracklist h3 {
+    font-family: 'Anton', sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    letter-spacing: 0.04em;
+    margin: 0 0 0.55rem;
+    color: var(--ink);
+  }
+  @media (max-width: 720px) {
+    .listen-layout { grid-template-columns: 1fr; }
+    .soundcloud-embed-slot { min-height: 260px; }
+  }
+
   /* tracklist table, styled like the media kit rider */
   .rider {
     width: 100%;
@@ -305,7 +396,7 @@
     <div class="hero-inner">
       <div class="hero-kicker">House · Tech House + Club · Los Angeles</div>
       <h1>DJ <span class="accent">6LA</span></h1>
-      <p class="hero-sub">Ibiza house energy from a living room in LA. If it slaps, I play it.</p>
+      <p class="hero-sub">Ibiza house energy. If it slaps, I play it.</p>
       <div class="hero-meta">
         <span><span class="dot"></span><a class="social-link" href="https://www.instagram.com/manifestinglex" target="_blank" rel="noopener">IG @ManifestingLex</a></span>
         <span><span class="dot"></span><a class="social-link" href="https://www.tiktok.com/@lexingtongee" target="_blank" rel="noopener">TikTok @lexingtongee</a></span>
@@ -320,7 +411,7 @@
 
   <section class="bio">
     <div class="section-head"><h2>About</h2></div>
-    <p>I&rsquo;m Alexis, DJ 6LA. LA based, playing house, tech house and club from my living room, with pure Ibiza energy: sun soaked, hands up, and it does not end slow, it ends with everybody still dancing. House music got me through chemo, so now I am chasing Coachella one mix at a time. My first mix drops December 30, 2026.</p>
+    <p>I&rsquo;m Alexis, DJ 6LA. LA based DJ playing house, tech house and club. Ibiza and Latin house energy: sun soaked, hands up, and it does not end slow, it ends with everybody still dancing.</p>
   </section>
 
   <section>
@@ -332,15 +423,25 @@
       <span class="pillar-tag cyan">Tech House</span>
       <span class="pillar-tag">Club</span>
     </div>
-    <p class="tone-line">On a <b>Pioneer DDJ-FLX4</b> with <b>Serato</b>, mostly from my living room in LA.</p>
+    <p class="tone-line"><b>Pioneer DDJ-FLX4</b> · <b>Serato</b></p>
   </section>
 
   <section>
-    <div class="section-head"><h2>Mixes</h2></div>
-    <p class="bio" style="font-size:1.02rem;max-width:60ch;">My first mix drops <b>December 30, 2026</b>. Mixes live on SoundCloud, full length, the way they were played.</p>
-    <p><a class="btn" href="https://soundcloud.com/" target="_blank" rel="noopener">SoundCloud (mixes coming soon)</a></p>
-    <p class="tone-line" style="margin-top:1.4rem;">The first mix: my 11 track Ibiza set, in the order I play it.</p>
-    <table class="rider">
+    <div class="section-head"><h2>Listen</h2></div>
+    <div class="listen-layout">
+      <div>
+        <p class="set-kicker">Ibiza Set</p>
+        <p class="bio" style="font-size:1.02rem;max-width:60ch;">Eleven tracks of Ibiza and Latin house energy, played in sequence.</p>
+        <!-- SOUNDCLOUD EMBED SLOT: Ibiza Set. Drop the SoundCloud iframe inside [data-soundcloud-embed-slot="ibiza-set"] and remove the placeholder content. -->
+        <div class="soundcloud-embed-slot" data-soundcloud-embed-slot="ibiza-set" data-set-title="Ibiza Set" role="img" aria-label="SoundCloud player for Ibiza Set">
+          <span class="slot-play" aria-hidden="true"></span>
+          <span class="slot-title">Ibiza Set</span>
+          <span class="slot-service">SoundCloud</span>
+        </div>
+      </div>
+      <div class="set-tracklist">
+        <h3>Tracklist</h3>
+        <table class="rider">
       <tr><td>01</td><td>Jump <span class="artist">· Levi</span></td></tr>
       <tr><td>02</td><td>Crazy For It <span class="artist">· Rampa, Adam Port, &amp;ME, Boys Noize</span></td></tr>
       <tr><td>03</td><td>Quema <span class="artist">· Favo</span></td></tr>
@@ -352,12 +453,14 @@
       <tr><td>09</td><td>All Night <span class="artist">· HUGEL, Divolly &amp; Markward</span></td></tr>
       <tr><td>10</td><td>This Is My Life (Bontan Remix) <span class="artist">· HoneyLuv, Roland Clark</span></td></tr>
       <tr><td>11</td><td>Frikitona (Maesic Remix) <span class="artist">· Andruss</span></td></tr>
-    </table>
+        </table>
+      </div>
+    </div>
   </section>
 
   <section>
-    <div class="section-head"><h2>Follow Along</h2></div>
-    <p class="bio" style="font-size:1.02rem;max-width:60ch;">The countdown, the clips and the sets all land on Instagram and TikTok first.</p>
+    <div class="section-head"><h2>Socials</h2></div>
+    <p class="bio" style="font-size:1.02rem;max-width:60ch;">Sets and clips on Instagram and TikTok.</p>
     <div class="pillars">
       <a class="pillar-tag" style="text-decoration:none;" href="https://www.instagram.com/manifestinglex" target="_blank" rel="noopener">Instagram · @ManifestingLex</a>
       <a class="pillar-tag cyan" style="text-decoration:none;" href="https://www.tiktok.com/@lexingtongee" target="_blank" rel="noopener">TikTok · @lexingtongee</a>
@@ -367,7 +470,7 @@
   <div class="contact-band">
     <div class="eyebrow">Contact / Booking</div>
     <h2>Book DJ 6LA</h2>
-    <p>DJ bookings, collabs, or just to say hi, fill out the form and I will get back to you.</p>
+    <p>For DJ bookings and collabs, fill out the form.</p>
     <a class="btn cyan-btn" href="https://docs.google.com/forms/d/e/1FAIpQLScoe6vZUidigMlsoHnA9FwgD9wTi87ncx6z1x8Kt0RFzDoE8Q/viewform" target="_blank" rel="noopener">Contact Me / Book DJ 6LA</a>
     <div class="contact-links">
       <a class="social-link" href="https://www.instagram.com/manifestinglex" target="_blank" rel="noopener">IG @ManifestingLex</a>
