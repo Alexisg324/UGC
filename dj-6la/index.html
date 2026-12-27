@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DJ 6LA · House, Tech House + Club · Los Angeles</title>
+<meta name="description" content="DJ 6LA is an LA based DJ playing house, tech house and club. Got cancer. Started DJing. First mix drops December 30, 2026 on SoundCloud.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #fffbfc;
+    --paper-raised: #ffffff;
+    --ink: #241820;
+    --pink: #e0338c;
+    --pink-deep: #97205f;
+    --pink-soft: #fdeaf3;
+    --cyan: #1fb8c9;
+    --cyan-soft: #e3fafb;
+    --cyan-deep: #0c6672;
+    --cyan-line: #b9ecef;
+    --line: #f2cfe3;
+    --muted: #7a6670;
+    --band-bg: #1c1116;
+    --band-text: #fbeef5;
+    --band-text-muted: #ecdbe4;
+    --band-cyan: #5fe0ea;
+    --band-pink: #ff6eb4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #1a1116;
+      --paper-raised: #241820;
+      --ink: #fbeef5;
+      --pink: #ff6eb4;
+      --pink-deep: #ffb3d9;
+      --pink-soft: #2c1622;
+      --cyan: #5fe0ea;
+      --cyan-soft: #12292b;
+      --cyan-deep: #5fe0ea;
+      --cyan-line: #2f5a5e;
+      --line: #452433;
+      --muted: #c9afbc;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Manrope', system-ui, sans-serif;
+    font-weight: 400;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 0 0 6rem;
+  }
+
+  a { color: var(--pink-deep); }
+  .social-link {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.15s ease;
+  }
+  .social-link:hover { border-bottom-color: currentColor; }
+
+  .eyebrow {
+    font-family: 'Anton', sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--pink);
+  }
+
+  .back-link {
+    display: inline-block;
+    padding: 1rem 2.5rem 0;
+    font-weight: 700;
+    font-size: 0.92rem;
+    text-decoration: none;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    background: linear-gradient(155deg, var(--pink) 0%, #c92377 68%, var(--pink-deep) 100%);
+    color: #fff;
+    padding: 3.6rem 2.5rem 3rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: -40% -10% auto auto;
+    width: 60%;
+    height: 140%;
+    background: radial-gradient(circle at 70% 30%, rgba(255,255,255,0.18), transparent 60%);
+    pointer-events: none;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    left: -6%;
+    bottom: -30%;
+    width: 40%;
+    height: 90%;
+    background: radial-gradient(circle, var(--cyan) 0%, transparent 65%);
+    opacity: 0.35;
+    filter: blur(2px);
+    pointer-events: none;
+  }
+  .hero-inner { position: relative; z-index: 1; }
+  .hero-kicker {
+    font-family: 'Anton', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--cyan-soft);
+    opacity: 0.95;
+  }
+  .hero h1 {
+    font-family: 'Anton', sans-serif;
+    font-weight: 400;
+    font-size: clamp(3.4rem, 10vw, 5.6rem);
+    line-height: 0.92;
+    letter-spacing: 0.01em;
+    margin: 0.35em 0 0.15em;
+  }
+  .hero h1 .accent { color: var(--cyan); }
+  .hero-sub {
+    font-size: 1.08rem;
+    font-weight: 600;
+    max-width: 34rem;
+    color: #fff5fa;
+    margin: 0 0 1.4rem;
+  }
+  .hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem 1.2rem;
+    font-size: 0.92rem;
+    font-weight: 700;
+  }
+  .hero-meta span { display: inline-flex; align-items: center; gap: 0.4rem; white-space: nowrap; }
+  .hero-meta .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--cyan); display: inline-block; }
+
+  .quote-strip {
+    background: var(--pink-soft);
+    border-bottom: 1px solid var(--line);
+    padding: 1.1rem 2.5rem;
+    text-align: center;
+  }
+  .quote-strip p {
+    margin: 0;
+    font-style: italic;
+    font-weight: 700;
+    color: var(--pink-deep);
+    font-size: 1.02rem;
+  }
+
+  /* ---------- SECTIONS ---------- */
+  section { padding: 2.6rem 2.5rem 0; }
+  section:last-of-type { padding-bottom: 2.6rem; }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    gap: 0.8rem;
+    margin-bottom: 1.1rem;
+    border-bottom: 2px solid var(--pink);
+    padding-bottom: 0.5rem;
+  }
+  .section-head h2 {
+    font-family: 'Anton', sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    font-size: 1.5rem;
+    margin: 0;
+    color: var(--ink);
+  }
+
+  .bio p { font-size: 1.02rem; max-width: 60ch; color: var(--ink); }
+
+  .pillars {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin: 0 0 0.9rem;
+  }
+  .pillar-tag {
+    font-family: 'Anton', sans-serif;
+    font-weight: 400;
+    font-size: 0.85rem;
+    letter-spacing: 0.03em;
+    padding: 0.55rem 1rem;
+    border-radius: 999px;
+    background: var(--pink-soft);
+    color: var(--pink-deep);
+    border: 1px solid var(--line);
+  }
+  .pillar-tag.cyan { background: var(--cyan-soft); color: var(--cyan-deep); border-color: var(--cyan-line); }
+  .tone-line { color: var(--muted); font-weight: 700; font-size: 0.92rem; }
+  .tone-line b { color: var(--ink); }
+
+  .btn {
+    display: inline-block;
+    font-family: 'Anton', sans-serif;
+    letter-spacing: 0.04em;
+    font-size: 0.95rem;
+    text-decoration: none;
+    color: #fff;
+    background: linear-gradient(155deg, var(--pink) 0%, #c92377 68%, var(--pink-deep) 100%);
+    padding: 0.75rem 1.4rem;
+    border-radius: 999px;
+  }
+  .btn.cyan-btn {
+    background: var(--band-bg);
+    color: var(--band-text);
+    border: 1px solid var(--band-cyan);
+  }
+
+  /* tracklist table, styled like the media kit rider */
+  .rider {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.96rem;
+  }
+  .rider tr { border-bottom: 1px solid var(--line); }
+  .rider tr:last-child { border-bottom: none; }
+  .rider td { padding: 0.65rem 0; vertical-align: top; }
+  .rider td:first-child {
+    font-family: 'Anton', sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.03em;
+    font-size: 0.82rem;
+    color: var(--pink-deep);
+    width: 3rem;
+    padding-right: 1rem;
+  }
+  .rider td .artist { color: var(--muted); font-weight: 600; }
+
+  /* footer / contact band */
+  .contact-band {
+    margin: 2.8rem 2.5rem 0;
+    background: var(--band-bg);
+    color: var(--band-text);
+    border-radius: 14px;
+    padding: 2.4rem 2.2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .contact-band::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 120%, rgba(224,51,140,0.35), transparent 55%),
+                radial-gradient(circle at 85% -20%, rgba(31,184,201,0.28), transparent 55%);
+    pointer-events: none;
+  }
+  .contact-band > * { position: relative; z-index: 1; }
+  .contact-band .eyebrow { color: var(--band-cyan); }
+  .contact-band h2 {
+    font-family: 'Anton', sans-serif;
+    font-weight: 400;
+    font-size: clamp(1.7rem, 4vw, 2.3rem);
+    margin: 0.3em 0 0.5em;
+    letter-spacing: 0.01em;
+    color: var(--band-text);
+  }
+  .contact-band p { max-width: 46ch; margin: 0 auto 1.2rem; color: var(--band-text-muted); font-weight: 600; }
+  .contact-links {
+    margin-top: 1.2rem;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+    font-weight: 700;
+    font-size: 0.92rem;
+    color: var(--band-text-muted);
+  }
+
+  .credit {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-top: 2.2rem;
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <a class="back-link" href="../">&#8592; Alexis Garcia · Media Kit</a>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="hero-kicker">House · Tech House + Club · Los Angeles</div>
+      <h1>DJ <span class="accent">6LA</span></h1>
+      <p class="hero-sub">Ibiza house energy from a living room in LA. If it slaps, I play it.</p>
+      <div class="hero-meta">
+        <span><span class="dot"></span><a class="social-link" href="https://www.instagram.com/manifestinglex" target="_blank" rel="noopener">IG @ManifestingLex</a></span>
+        <span><span class="dot"></span><a class="social-link" href="https://www.tiktok.com/@lexingtongee" target="_blank" rel="noopener">TikTok @lexingtongee</a></span>
+        <span><span class="dot"></span>Los Angeles, CA</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="quote-strip">
+    <p>&ldquo;Got cancer. Started DJing.&rdquo;</p>
+  </div>
+
+  <section class="bio">
+    <div class="section-head"><h2>About</h2></div>
+    <p>I&rsquo;m Alexis, DJ 6LA. LA based, playing house, tech house and club from my living room, with pure Ibiza energy: sun soaked, hands up, and it does not end slow, it ends with everybody still dancing. House music got me through chemo, so now I am chasing Coachella one mix at a time. My first mix drops December 30, 2026.</p>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>The Sound</h2></div>
+    <div class="pillars">
+      <span class="pillar-tag">Ibiza House</span>
+      <span class="pillar-tag cyan">Afro House</span>
+      <span class="pillar-tag">Latin House</span>
+      <span class="pillar-tag cyan">Tech House</span>
+      <span class="pillar-tag">Club</span>
+    </div>
+    <p class="tone-line">On a <b>Pioneer DDJ-FLX4</b> with <b>Serato</b>, mostly from my living room in LA.</p>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>Mixes</h2></div>
+    <p class="bio" style="font-size:1.02rem;max-width:60ch;">My first mix drops <b>December 30, 2026</b>. Mixes live on SoundCloud, full length, the way they were played.</p>
+    <p><a class="btn" href="https://soundcloud.com/" target="_blank" rel="noopener">SoundCloud (mixes coming soon)</a></p>
+    <p class="tone-line" style="margin-top:1.4rem;">The first mix: my 11 track Ibiza set, in the order I play it.</p>
+    <table class="rider">
+      <tr><td>01</td><td>Jump <span class="artist">· Levi</span></td></tr>
+      <tr><td>02</td><td>Crazy For It <span class="artist">· Rampa, Adam Port, &amp;ME, Boys Noize</span></td></tr>
+      <tr><td>03</td><td>Quema <span class="artist">· Favo</span></td></tr>
+      <tr><td>04</td><td>Mamacita <span class="artist">· Yung Omz</span></td></tr>
+      <tr><td>05</td><td>Bad Man <span class="artist">· Kashovski</span></td></tr>
+      <tr><td>06</td><td>Dia De Sol <span class="artist">· Mozambo</span></td></tr>
+      <tr><td>07</td><td>Sonidito <span class="artist">· HUGEL, Tom Enzy</span></td></tr>
+      <tr><td>08</td><td>Teke Teke <span class="artist">· HUGEL, Tom Enzy</span></td></tr>
+      <tr><td>09</td><td>All Night <span class="artist">· HUGEL, Divolly &amp; Markward</span></td></tr>
+      <tr><td>10</td><td>This Is My Life (Bontan Remix) <span class="artist">· HoneyLuv, Roland Clark</span></td></tr>
+      <tr><td>11</td><td>Frikitona (Maesic Remix) <span class="artist">· Andruss</span></td></tr>
+    </table>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>Follow Along</h2></div>
+    <p class="bio" style="font-size:1.02rem;max-width:60ch;">The countdown, the clips and the sets all land on Instagram and TikTok first.</p>
+    <div class="pillars">
+      <a class="pillar-tag" style="text-decoration:none;" href="https://www.instagram.com/manifestinglex" target="_blank" rel="noopener">Instagram · @ManifestingLex</a>
+      <a class="pillar-tag cyan" style="text-decoration:none;" href="https://www.tiktok.com/@lexingtongee" target="_blank" rel="noopener">TikTok · @lexingtongee</a>
+    </div>
+  </section>
+
+  <div class="contact-band">
+    <div class="eyebrow">Contact / Booking</div>
+    <h2>Book DJ 6LA</h2>
+    <p>DJ bookings, collabs, or just to say hi, fill out the form and I will get back to you.</p>
+    <a class="btn cyan-btn" href="https://docs.google.com/forms/d/e/1FAIpQLScoe6vZUidigMlsoHnA9FwgD9wTi87ncx6z1x8Kt0RFzDoE8Q/viewform" target="_blank" rel="noopener">Contact Me / Book DJ 6LA</a>
+    <div class="contact-links">
+      <a class="social-link" href="https://www.instagram.com/manifestinglex" target="_blank" rel="noopener">IG @ManifestingLex</a>
+      <span>&middot;</span>
+      <a class="social-link" href="https://www.tiktok.com/@lexingtongee" target="_blank" rel="noopener">TikTok @lexingtongee</a>
+      <span>&middot;</span>
+      <span>Los Angeles, CA</span>
+    </div>
+  </div>
+
+  <footer class="credit">DJ 6LA · Los Angeles</footer>
+
+</div>
+
+</body>
+</html>
